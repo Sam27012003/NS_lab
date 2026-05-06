@@ -1,0 +1,59 @@
+#include <stdio.h> #include <string.h>
+
+#define pl printf #define sf scanf
+
+char de[26]="XDGSZANYOBTMJCEVFHK WPLQURI"; char EC[26] "abcdefghijklmnopqrstuvwxyz";
+
+void e(char *p);
+
+void d(char *p);
+
+int main() {
+
+char p[100],
+
+pf("Enter the plain text: ");
+
+sfi"%s". p
+
+pf("Encrypted text: ");
+
+elp);
+
+pf("%s\n", p):
+
+pf("Decrypted text: ");
+
+dip);
+
+pi("sin", p):
+
+return 0;
+
+void e(char *p) {
+
+for (int i=0; p[i]!= '\0'; i++) {
+
+if (p[i] = 'a' && p[i] <='z') {
+
+p[i]=de[p[i]-'a'];
+
+void d(char *p) {
+
+for (int i= 0; p[i] != '\0'; i++) { for (int j=0;j<26; j++) {
+
+if (dc[j]= p[i]){
+
+1
+
+break:
+
+p=EC[j];
+
+Output:
+
+Enter the plain text: hello
+
+Encrypted text: NZMMV
+
+Decrypted text: hello
