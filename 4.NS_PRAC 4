@@ -1,0 +1,45 @@
+
+Clear:
+
+Cle
+
+4-11:
+
+npq:
+
+phi (p-1)*(q-1);
+
+d-1:
+
+P5:
+
+plaintext P
+
+disp The plain text is: ");
+
+disp(P);
+
+while t-1 do
+
+if(modulo(c*d. phi)-1)
+
+1-0,
+
+else
+
+end
+
+d=d+1;
+
+end
+
+e-modulo(Pe, n);
+
+displ The Cipher text is: '),
+
+disp(c),
+
+Pemodulo(c'd, n);
+
+disp(The decoded plain text is: ");
+disp(p);
