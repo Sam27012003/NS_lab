@@ -1,0 +1,73 @@
+/Simple C program to encrypt and decrypt a string using switch-case
+
+#include <stdio.h>
+
+#include <string.h>
+
+int main(){
+
+int i, choice;
+
+char str[100];
+
+printf("Please enter a string: ");
+
+fgets(str, sizeof(str), stdin);
+
+strstrespn(str, "\n")] = '0';
+
+printf("\nPlease choose an option:in");
+
+printf("1 Encrypt the string\n");
+
+printf("2 Decrypt the string\n");
+
+printf("Enter choice: ");
+
+if (scanf("%d", &choice) != 1) {
+
+printf("Invalid input.\n");
+
+retum 1:
+
+switch (choice) (
+
+case 1:
+
+for (i=0; str[i]!= 0; ++) {
+
+str[i]str[i] +3; // encryption key
+
+break:
+
+printf("\nEncrypted string %s\n", str);
+
+case 2:
+
+for (i=0; str[i] != 0; i++) {
+
+str[i]str[i]-3; // decryption key
+
+printf("\nDecrypted string: %s\n", str);
+
+break;
+
+printf("Invalid choice. n");
+
+default:
+
+return 0;
+
+Output:
+
+Please enter a string: HelloWorld
+
+Please choose an option:
+
+1 Encrypt the string
+
+2 Decrypt the string
+
+Enter choice: 1
+
+Encrypted string: KhoorZruog
