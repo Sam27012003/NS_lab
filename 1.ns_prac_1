@@ -1,0 +1,46 @@
+#include <stdio.h> /*
+#include <string.h> /*
+
+standard input output, e.g. printf scanf etc */standard string related functions, e.g. strcmp */
+
+int main()
+
+#include <conio.h> /* standard console functions, e.g. clrscr */
+
+char username[15];
+
+char password [12]:
+
+printf("Enter your username:\n");
+
+scanf("%s", &username);
+
+printf("Enter your password:\n"); scanf("%s", &password);
+
+if(strcmp(username, "admin") == 0)
+
+if(strcmp(password, "admin") == 0)
+
+printf("\nWelcome. Login Success!");
+
+else
+
+printf("\nWrong password");
+
+else
+
+printf("\nInvalid username");
+
+return 0;
+
+Output:
+
+Enter your username:
+
+admin
+
+Enter your password:
+
+admin
+
+Welcome. Login Success!
